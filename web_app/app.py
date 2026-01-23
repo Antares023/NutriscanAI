@@ -1,3 +1,7 @@
+import os
+# WORKAROUND: Fix protobuf crash on generic cloud environments
+os.environ["PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION"] = "python"
+
 import streamlit as st
 from PIL import Image
 import time
