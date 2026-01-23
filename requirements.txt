@@ -1,7 +1,6 @@
-tensorflow-cpu
+tensorflow-cpu==2.15.0
 numpy
 pandas
 pillow
 streamlit
 matplotlib
-protobuf<=3.20.3
