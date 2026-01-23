@@ -5,16 +5,16 @@ import os
 import sys
 import importlib
 
-# Add src to path
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
+# Add src to path (optional if running from root, but good for safety)
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), 'src')))
 
 # Reload modules to ensure latest logic is used
 try:
-    import knowledge_base
+    from src import knowledge_base
     importlib.reload(knowledge_base)
-    import inference
+    from src import inference
     importlib.reload(inference)
-    from inference import predict_food
+    from src.inference import predict_food
 except ImportError:
     st.error("Backend modules not found. Please ensure 'src' directory exists.")
     def predict_food(path): return {"error": "Module not found"}

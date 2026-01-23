@@ -1,6 +1,7 @@
-tensorflow
+tensorflow-cpu
 numpy
 pandas
 pillow
 streamlit
 matplotlib
+protobuf<=3.20.3
